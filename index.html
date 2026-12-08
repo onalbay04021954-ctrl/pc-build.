@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC BUILD</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container row">
+      <a href="#" class="logo">PC BUILD</a>
+      <nav class="nav" id="nav">
+        <a href="#builds">Сборки</a>
+        <a href="#order">Заказать</a>
+        <a href="#order">Зарегистрироваться</a>
+      </nav>
+      <button class="burger" id="burger">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Игровые компьютеры<br>под любые задачи</h1>
+        <p class="muted">Индивидуальная сборка, тест в играх и 3 года гарантии. Доставка по всей стране.</p>
+        <a href="#order" class="btn glow-btn">Подобрать ПК</a>
+      </div>
+      <div class="img-box">
+        <div class="glow"></div>
+        <img src="pc.png" alt="Игровой компьютер">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="builds">
+    <div class="container">
+      <h2>Готовые сборки в наличии</h2>
+      
+      <div class="build-card">
+        <div>
+          <div class="card-top">
+            <h3>ULTRA GAMING PRO</h3>
+            <span class="badge">рекомендуемый!</span>
+          </div>
+          <ul class="specs">
+            <li>Intel core i7-14700K</li>
+            <li>GeForce RTX4070 TI</li>
+            <li>32GB DDR5 / 2TB SSD</li>
+          </ul>
+          <div class="prices">
+            <span class="price-new">1 290 000 ₸</span>
+            <span class="price-old">1 690 000 ₸</span>
+            <span class="discount">-23%</span>
+          </div>
+          <a href="#order" class="btn">Заказать</a>
+        </div>
+        <img src="pc.png" alt="Ultra Gaming Pro" class="card-img">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="order">
+    <div class="container">
+      <form class="form-card" id="form" novalidate>
+        <label>Ваше имя</label>
+        <input type="text" id="name" placeholder="Имя...">
+
+        <label>Номер телефона или Telegram</label>
+        <input type="text" id="contact" placeholder="+7 (707) 123-12-12 или @username">
+
+        <label>Пожелания к сборке (бюджет, игры, задачи)</label>
+        <textarea id="wishes" rows="4" placeholder="Например: ПК до 500 000 ₸ для CS2 и Dota2."></textarea>
+
+        <p class="status" id="status"></p>
+        <button type="submit" class="btn full-btn">Отправить заявку</button>
