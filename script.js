@@ -7,6 +7,7 @@ burger.onclick = () => {
 
 const form = document.getElementById('form');
 const status = document.getElementById('status');
+const push = document.getElementById('push');
 
 form.onsubmit = (e) => {
   e.preventDefault();
@@ -19,6 +20,13 @@ form.onsubmit = (e) => {
   } else {
     status.textContent = 'Заявка отправлена! Мы свяжемся с вами в течение 15 минут.';
     status.style.color = '#34D399';
+    
+    // Показываем пуш-уведомление
+    push.style.display = 'block';
+    setTimeout(() => {
+      push.style.display = 'none';
+    }, 3000);
+
     form.reset();
   }
 };
